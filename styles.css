@@ -1,0 +1,160 @@
+
+.heading1 {
+    color: rgb(186, 205, 186);
+    font-size: 2rem;
+    text-align: right;
+    text-transform: uppercase;
+    text-decoration: underline;
+    font-weight: 900;  
+    letter-spacing: 5px;
+}
+
+.heading2 {
+    color: rgba(110, 110, 110, 1);
+    margin-left: 5rem;
+}
+
+.heading3 {
+    color: hsl(260, 64%, 18%);
+    margin-top: 5rem;
+}
+
+.good{
+    background-color: green;
+    width: 200px;
+    height: 200px;
+    /* border-radius: 50%; */
+    border: 5px solid black;
+    padding: 5px;
+    position: relative;
+    left: 10rem;
+    top: 10rem;
+}
+
+.good p{
+    color: white;
+    font-size: 1.5rem;
+    /* text-align: center; */
+}
+
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 3rem;
+    color: rgb(69, 77, 69);
+}
+
+/* p{
+    line-height: 2;
+    color: rgb(192, 16, 16);
+} */
+
+.highlight{
+    background-color: yellow;
+}
+
+#main-title{
+    text-transform: uppercase;
+}
+
+a{
+    text-decoration: none;
+}
+
+/* body{
+    background: #c43939;
+background: linear-gradient(90deg, rgba(196, 57, 57, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+} */
+
+
+.highlight{
+    font-size: 40px;
+    text-shadow: 50px 39px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* form{
+    box-shadow: -155px -125px 74px 200px rgba(0,0,0,0.75);
+-webkit-box-shadow: -155px -125px 74px 200px rgba(0,0,0,0.75);
+-moz-box-shadow: -155px -125px 74px 200px rgba(0,0,0,0.75);
+} */
+
+body{
+    background-image: url("https://compote.slate.com/images/4c4a2b1d-3e84-4533-9f23-2e490aa23fee.jpeg?crop=1560%2C1040%2Cx0%2Cy0");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#ancestor{
+    width: 300px;
+    height: 300px;
+    background-color:blue;
+    position: relative;
+    left: 4rem;
+}
+
+#child{
+    width: 500px;
+    height: 500px;
+    background-color: red;
+    position: absolute;
+    top: 3rem;
+    left: 3rem;
+    transition: all 0.9s ease-in-out;
+}
+
+#navbar{
+    background-color: blue;
+    /* Height: 50px; */
+    width: 100%;
+    color: white;
+    padding: 1rem;
+    position:fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+#container{
+    position: relative;
+    width: 100vw;
+    height: fit-content;
+}
+
+#img-container{
+  height: 100%;
+  width: 100%;
+}
+
+#img-container img{
+  height: 100%;
+  width: 100%;
+}
+
+#overlay{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+#child:hover{
+    background-color: green;
+}
+
+@keyframes love {
+    0%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-20px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+    
+}

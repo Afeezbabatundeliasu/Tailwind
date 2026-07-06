@@ -1,0 +1,197 @@
+
+.New{
+    width: 400px;
+    height: 400px;
+}
+
+#newT{
+    background-color: rgb(111, 0, 255);
+    transition: all 0.5s ease-in-out;
+}
+
+#newT:hover{
+    background-color: aquamarine;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #010102; 
+  color: white;
+  transition: all 0.3s ease; 
+}
+
+input:focus {
+  border-color: rgb(242, 0, 255);
+  box-shadow: 0 0 0 3px rgba(0, 2, 6, 0.25); 
+  outline: none; 
+       
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #4CAF50; 
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.5s ease; 
+}
+
+button:active {
+  background-color: #000000; 
+  transform: scale(1.2); 
+}
+
+li:first-child{
+    font-size: 1.5rem;
+    color: red;
+}
+
+li:last-child{
+    font-size: 1.5rem;
+    color: blue;
+}
+
+li:nth-child(2){
+    font-size: 1rem;
+    color: green;
+    font-style: italic;
+}
+
+li:nth-child(3){
+    font-size: 1rem;
+    color: yellow;
+    font-style: oblique;
+}
+
+/* :Hover- Uses mouse over element */
+/* :focus- Element recieve input focus */
+
+.box{
+    width: 300px;
+    height: 300px;
+}
+
+#bx1{
+    background-color: rgb(255, 191, 0);
+    transition: all 0.5s ease-in-out;
+}
+
+#bx1:hover{
+    transform: scale(1.2) translateX(-30px);
+    transition: all 0.3s ease-in-out;
+    cursor: grabbing;
+}
+
+#bx2{
+    background-color: rgb(0, 255, 255);
+    transition: all 0.5s ease-in-out;
+}
+
+#bx2:hover{
+    transform: rotateX(30deg) translateX(20px) translateY(10px);
+    transition: all 0.3s ease-in-out;
+    cursor: zoom-in;
+}
+
+#bx3{
+    background-color: rgb(255, 0, 128);
+    transition: all 0.5s ease-in-out;
+}
+
+#bx3:hover{
+    transform: rotateY(50deg) ;
+    transition: all 0.3s ease-in-out;
+    cursor: crosshair;
+}
+
+#bx4{
+    background-color: rgb(0, 255, 128);
+    transition: all 0.5s ease-in-out;
+}
+
+#bx4:hover{
+    transform: skewY(20deg);
+    transition: all 0.3s ease-in-out;
+    cursor: wait;
+}
+
+#bx5{
+    background-color: rgb(0, 128, 255);
+    transition: all 0.5s ease-in-out;
+}
+
+#bx5:hover{
+    transform: translateY(30px) scale(1.0) skewX(10deg) rotateY(30deg);
+    transition: all 0.3s ease-in-out;
+    cursor: progress;
+}
+
+.Sha{
+    
+    background-color: cornflowerblue;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15)
+}
+
+.Fill{
+     box-shadow: 0 0 15px rgba(59,130,246,0.5);
+     text-shadow: 5px 5px 4px #4c68afd3;
+}
+
+#Po{
+    text-shadow: 5px 5px 4px #4c68afd3;
+}
+
+/* box-shadow: offset-x offset-y blur-radius spread-radius color inset; */
+
+/* text-shadow: h-shadow v-shadow blur-radius color|none|initial|inherit; */
+
+.bx{
+    width: 330px;
+    height: 330px;
+}
+
+#box2{
+    background-color: cadetblue;
+    padding: 20px;
+    border-radius: 40px;
+    border-style: solid ;
+    border-width: 20px;
+    margin: 20px;
+    box-sizing: border-box;
+}
+
+/* Use of border box :It automatically includes the padding and border in the element's total width and height. This means that when you set the width and height of an element, it will include the content, padding, and border, making it easier to manage the layout without unexpected sizing issues. */
+
+
+#box1{
+    background-color: coral;
+   box-sizing: content-box; 
+  width: 300px;
+  height: 100px;
+  padding: 20px;
+  border: 10px solid black;
+}
+
+#box3{
+    box-sizing: border-box;
+  width: 300px;
+  height: 100px;
+  padding: 20px;
+  border: 5px solid black;
+}
+
+#box4{
+    box-sizing: border-box;
+  width: 300px;
+  height: 100px;
+  padding: 20px;
+  margin: 40px;
+  border: 10px solid black;
+}
+
+
+
+
